@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.ticketforge.gmailscanner</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/pranjalimhatre/Scaler/AdvancedAI/Projects/TicketForge/.venv/bin/python3</string>
+        <string>/Users/pranjalimhatre/Scaler/AdvancedAI/Projects/TicketForge/services/gmailScanner.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/pranjalimhatre/Scaler/AdvancedAI/Projects/TicketForge/services/</string>
+
+    <key>StartInterval</key>
+    <integer>60</integer>
+
+    <key>StandardOutPath</key>
+    <string>/Users/pranjalimhatre/Scaler/AdvancedAI/Projects/TicketForge/scheduler/scan.out.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/pranjalimhatre/Scaler/AdvancedAI/Projects/TicketForge/scheduler/scan.err.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>VIRTUAL_ENV</key>
+        <string>/Users/pranjalimhatre/Scaler/AdvancedAI/Projects/TicketForge/.venv/bin/</string>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+</dict>
+</plist>
